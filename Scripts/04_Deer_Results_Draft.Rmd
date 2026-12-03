@@ -153,7 +153,7 @@ legend(
 
 ### Figure 1. Annual White-tailed Deer Observations in North Carolina (2010–2020)
 Question: How did the number of recorded white-tailed deer observations change from 2010 to 2020?
-Observed pattern: The annual number of observations increased (12 records in 2010 to 1,048 in 2020).
+Observed pattern: The annual number of observations increased (12 records in 2010 to 1,048 in 2020). During the same period, the number of observers recording deer also increased from 10 to 607.
 Units: Number of iNaturalist observation records per year.
 Limitation: The observed numbers do not equate to the actual number of deer populations. This trend may merely indicate an increase in people's participation on the iNaturalist platform, rather than an actual growth in the deer population.
 
@@ -508,7 +508,7 @@ The observational unit for the deer dataset is an individual iNaturalist observa
 
 The current exploratory analysis examines several patterns in the available data:
 
-- **Temporal patterns:** Changes in the number of deer observations recorded annually from 2010 through 2020.
+- **Temporal patterns:** Both deer observations (12 to 1,048) and unique deer observers (10 to 607) increased substantially between 2010 and 2020.
 - **Geographic patterns:** Differences in the distribution and number of deer observations across North Carolina counties.
 - **Development patterns:** Spatial comparisons between deer observations and county level changes in housing units.
 - **Vegetation patterns:** Spatial comparisons between deer observations and county level changes in vegetation values.
