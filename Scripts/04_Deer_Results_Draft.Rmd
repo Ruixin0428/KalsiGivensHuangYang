@@ -346,7 +346,7 @@ map4_deer_in_NC = ggplot() +
                      values = c("Deer Observation" = "cyan")) +
   guides(color = guide_legend(override.aes = list(size = 2, alpha = 1)),
          fill = "none") +
-  labs(caption = "The top figure shows the distribution of white-tailed deer observations before development, and the bottom figure shows distribution after\ndevelopment. Deer observations in the top figure is the sum from 2010 to 2015 due to the limitation of small data points, and the ones in\nthe bottom figure is from 2020. Note that after development, more deer observations were made in counties with higher increase in housing\nunit.") +
+  labs(caption = "The top figure shows the distribution of white-tailed deer observations before development, and the bottom figure shows distribution after\ndevelopment. Deer observations in the top figure is the sum from 2010 to 2015 due to the limitation of small data points, and the ones in\nthe bottom figure is from 2020, so there is a limitation for possible bias. Note that after development, more deer observations were made\nin counties with higher increase in housing unit.") +
   theme_bw() +
   theme(plot.caption = element_text(hjust = 0, vjust = -2, size = 12),
         legend.justification = c("right", "top"),
@@ -376,7 +376,7 @@ map6_deer_in_NC = ggplot() +
                      values = c("Deer Observation" = "cyan")) +
   guides(color = guide_legend(override.aes = list(size = 2, alpha = 1)),
          fill = "none") +
-  labs(caption = "The top figure shows the distribution of white-tailed deer observations before loss of vegetation coverage - marked as pre-development, and\nthe bottom figure shows distribution afterwards. Deer observations in the top figure is the sum from 2010 to 2015 due to the limitation of small\ndata points, and the ones in the bottom figure is from 2020. Note that after development, more deer observations were made in counties with\nhigher loss in vegetation coverage.") +
+  labs(caption = "The top figure shows the distribution of white-tailed deer observations before loss of vegetation coverage - marked as pre-development, and\nthe bottom figure shows distribution afterwards. Deer observations in the top figure is the sum from 2010 to 2015 due to the limitation of small\ndata points, and the ones in the bottom figure is from 2020, so there is a limitation for possible bias. Note that after development, more deer\nobservations were made in counties with higher loss in vegetation coverage.") +
   theme_bw() +
   theme(plot.caption = element_text(hjust = 0, vjust = -2, size = 12),
         legend.justification = c("right", "top"),
