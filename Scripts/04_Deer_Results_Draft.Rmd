@@ -1,6 +1,6 @@
 ---
-title: "03_Deer_Exploratory_Analysis.Rmd"
-author: "Ruixin Yang Sara Huang, Gina Givens, Jasleen Kalsi"
+title: "04_Deer_Results_Analysis.Rmd"
+author: "Ruixin Yang, Sara Huang, Gina Givens, Jasleen Kalsi"
 date: "2026-10-29"
 output:
   pdf_document: default
@@ -123,7 +123,7 @@ plot(
   lwd = 2,
   ylim = c(0, max(annual_comparison$Observations)),
   xlab = "Year",
-  ylab = "Deer observation records",
+  ylab = "Count",
   main = "Deer Observations and iNaturalist Users in NC",
   xaxt = "n"
 )
